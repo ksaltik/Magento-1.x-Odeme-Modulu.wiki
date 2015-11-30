@@ -1,8 +1,8 @@
 Yol Haritası
 
-1. Modülün arka planı ve önyüzü tasarımı 30.11.2015
-2. Veritabanı kurulum dosyaları          02.12.2015
-3. Geri Kalan Modül Yazılımı             10.12.2015
+1. Modülün arka planı ve önyüzü tasarımı 02.11.2015
+2. Veritabanı kurulum dosyaları          05.12.2015
+3. Geri Kalan Modül Yazılımı             07.12.2015
 4. İlk Sürüm Adayı ve Modül Testi        11.12.2015
 5. 2. Sürüm Adayı ve Modül Testi         12.12.2015
 6. 3.Sürüm Adayı ve Modül Testi          13.12.2015
